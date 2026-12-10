@@ -1,0 +1,6 @@
+name = "lean_code_du_travail"
+version = "0.1.0"
+defaultTargets = ["CodeDuTravail"]
+
+[[lean_lib]]
+name = "CodeDuTravail"

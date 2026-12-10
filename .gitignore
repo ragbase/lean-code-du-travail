@@ -1,0 +1,7 @@
+.lake/
+data/
+__pycache__/
+*.pyc
+/tmp/
+._*
+
