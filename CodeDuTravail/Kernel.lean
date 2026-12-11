@@ -4,12 +4,12 @@
 
   Provides:
   1. Pure-Lean UTF-8 string encoding (`encStr`), prefix/stem parser (`splitNum`), typography normalizer
-     (`compactStr`), and key packers (`makeCodeKey`, `makeStemKey`, `makeCompactKey`) with hand-proved
+     (`compactStr`), and key packers (`makeCodeKey`, `makeStemKey`, `makeCompactKey`) with proved
      injectivity theorems (`makeCodeKey_injective`, `makeStemKey_injective`, `makeCompactKey_injective`).
   2. `NatTree`: balanced binary search tree of `Nat`-encoded keys with O(log N) kernel lookup
-     via native GMP `Nat.beq` / `Nat.blt` and hand-proved BST soundness (`not_mem_of_isBST_contains_false`).
+     via native GMP `Nat.beq` / `Nat.blt` and proved BST soundness (`not_mem_of_isBST_contains_false`).
   3. `Bucket16` & `Bucket256`: 256-way partitioned index (`16 × 16`) keyed by `bucket256 k`
-     with hand-proved partition soundness (`Bucket256.not_mem_of_contains_false`) and CDT key counter (`countCode0`).
+     with proved partition soundness (`Bucket256.not_mem_of_contains_false`) and CDT key counter (`countCode0`).
   4. `Ref`, `RefStatus`, `refKeysConsistent`, `classifyRef`, `resolves`, and propositional soundness
      `not_mem_liveIdx_of_unresolved` wiring `Bucket256.Valid` into every shard's end theorems.
   5. `LiveArticle`, date-based `inForceAt`, `isSortedByKey`, `findAdjacentDuplicates`, `adj_dup_complete`,
@@ -44,7 +44,7 @@ def encChars (acc : Nat) : List Char → Nat
   | [] => acc
   | c :: cs => encChars (encBytes acc (encodeUtf8Char c.val.toNat)) cs
 
-/-- Strictly injective UTF-8 string-to-`Nat` encoding with leading sentinel `1`
+/-- UTF-8 string-to-`Nat` encoding with leading sentinel `1`, injective by construction (not proved here)
     (identical to Python `enc_utf8`). -/
 def encStr (s : String) : Nat :=
   encChars 1 s.toList
@@ -497,7 +497,7 @@ inductive RefSource where
   | both
   deriving Repr, DecidableEq, BEq
 
-/-- Complete Round 2 kernel classification of a cross-reference. -/
+/-- Complete kernel classification of a cross-reference. -/
 inductive RefStatus where
   | resolved
   | r0NotYetInForce
@@ -562,7 +562,7 @@ def isOneDigitSourceChapterTypo (liveIdx : Bucket256) (r : Ref) : Bool :=
       false
   | _, _ => false
 
-/-- Complete, deterministic Round 2 kernel classifier for all reference statuses. -/
+/-- Complete, deterministic kernel classifier for all reference statuses. -/
 def classifyRef
     (liveIdx : Bucket256)
     (futureIdx : Bucket256)

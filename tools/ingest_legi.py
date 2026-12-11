@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Stream official DILA LEGI open data (global snapshot + all subsequent daily increments
+Stream official DILA LEGI open data (global snapshot + all subsequent incremental archives
 in chronological order, applying each increment's liste_suppression_legi.dat) without
 unpacking the corpus to disk.
 
@@ -431,7 +431,7 @@ def write_sources_md(sources: list[dict[str, Any]], out_path: Path) -> None:
         "",
         f"- **Origin**: `{BASE_URL}` (Direction de l'information légale et administrative — DILA, Licence Ouverte / Open Licence 2.0)",
         f"- **Global snapshot**: `{sources[0]['name']}`",
-        f"- **Daily increments applied**: {len(sources) - 1} (in strict chronological order, applying `liste_suppression_legi.dat` per increment)",
+        f"- **Incremental archives applied**: {len(sources) - 1} (in strict chronological order, applying `liste_suppression_legi.dat` per increment)",
         f"- **Date of last increment**: `{last_date_str}` (`{last_inc}`)",
         f"- **Total archive bytes streamed**: {total_bytes:,} bytes ({total_bytes / (1024**3):.2f} GiB)",
         "",
@@ -464,7 +464,7 @@ def hash_file(path: Path) -> tuple[int, str]:
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description="Stream DILA LEGI global + daily increments.")
+    parser = argparse.ArgumentParser(description="Stream DILA LEGI global + incremental archives.")
     parser.add_argument("--base-url", default=BASE_URL)
     parser.add_argument("--global-file", default="Freemium_legi_global_20261108-140000.tar.gz")
     parser.add_argument("--preloaded-global", default=None, help="Optional path to already-downloaded global tar.gz")

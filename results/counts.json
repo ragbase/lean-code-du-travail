@@ -196,7 +196,7 @@
       "R3_wrong_level": 41
     },
     "by_class": {
-      "confirmed_fault": 234,
+      "confirmed_fault": 246,
       "decree_candidate": 4,
       "frozen_holdover": 13,
       "historical_on_purpose": 2,
@@ -206,10 +206,10 @@
       "outdated_substituted_by_law": 41,
       "redirected_by_law": 47,
       "source_not_in_force": 54,
-      "typography_fault": 6,
+      "typography_fault": 5,
       "weak_decree_candidate": 10,
-      "wrong_code": 6,
-      "wrong_level": 33
+      "wrong_code": 5,
+      "wrong_level": 23
     },
     "by_how_known": {
       "lookup checked by the Lean kernel": 447,
@@ -226,7 +226,7 @@
       "historical_on_purpose": 2,
       "redirected_by_law": 46,
       "frozen_holdover": 11,
-      "with_transfere_replacement": 10,
+      "with_replacement": 4,
       "by_class": {
         "confirmed_fault": 217,
         "frozen_holdover": 11,
@@ -237,16 +237,16 @@
       }
     },
     "reference_by_class": {
-      "confirmed_fault": 234,
+      "confirmed_fault": 246,
       "frozen_holdover": 13,
       "historical_on_purpose": 2,
       "liens_metadata_rot": 50,
       "not_yet_in_force": 2,
       "redirected_by_law": 47,
       "source_not_in_force": 54,
-      "typography_fault": 6,
-      "wrong_code": 6,
-      "wrong_level": 33
+      "typography_fault": 5,
+      "wrong_code": 5,
+      "wrong_level": 23
     },
     "R3_wrong_level": 41,
     "R3_wrong_code": 5,
@@ -308,6 +308,6 @@
     "compact_live_index_keys": 149319,
     "reference_shards": 62,
     "total_lean_modules": 165,
-    "total_public_theorems": 1137
+    "total_named_theorems": 1137
   }
 }

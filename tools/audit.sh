@@ -134,6 +134,13 @@ import pathlib, re, subprocess, sys
 shard_path = pathlib.Path("CodeDuTravail/Shards/Ancienne.lean")
 orig = shard_path.read_text(encoding="utf-8")
 
+# Control: the unchanged shard must pass the same way, so that a rejection below is due to the mutation.
+p0 = subprocess.run(["lake", "env", "lean", "--stdin"], input=orig, text=True, capture_output=True)
+if p0.returncode != 0:
+    print("ERROR: control run of the unchanged shard failed:", (p0.stdout + p0.stderr)[-2000:])
+    sys.exit(1)
+print("OK: Control run of the unchanged shard passes.")
+
 # Mutation 1: Forge an extra fault row into expectedR1
 mut1 = re.sub(
     r"def expectedR1 : List Ref := \[",
@@ -146,7 +153,7 @@ p1 = subprocess.run(["lake", "env", "lean", "--stdin"], input=mut1, text=True, c
 if p1.returncode == 0:
     print("ERROR: Mutation 1 (forged expectedR1 row) unexpectedly PASSED Lean!")
     sys.exit(1)
-print("OK: Mutation 1 (forged fault row in expectedR1) REJECTED by Lean kernel.")
+print("OK: Mutation 1 (forged fault row in expectedR1) REJECTED by Lean.")
 
 # Mutation 2: Corrupt targetNum string without updating targetStemKey -> keys_match_text MUST fail
 m_tnum = re.search(r'targetNum := "([^"]+)"', orig)
@@ -156,7 +163,7 @@ p2 = subprocess.run(["lake", "env", "lean", "--stdin"], input=mut2, text=True, c
 if p2.returncode == 0:
     print("ERROR: Mutation 2 (corrupted targetNum string) unexpectedly PASSED Lean!")
     sys.exit(1)
-print("OK: Mutation 2 (mutated targetNum without matching key) REJECTED by Lean kernel.")
+print("OK: Mutation 2 (mutated targetNum without matching key) REJECTED by Lean.")
 PY
 
 echo "=== [5/6] Comparing results/faults.csv 1-to-1 against Lean expected* lists ==="

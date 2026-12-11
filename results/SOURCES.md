@@ -2,7 +2,7 @@
 
 - **Origin**: `https://echanges.dila.gouv.fr/OPENDATA/LEGI/` (Direction de l'information légale et administrative (DILA), Licence Ouverte / Open Licence 2.0)
 - **Global snapshot**: `Freemium_legi_global_20261108-140000.tar.gz`
-- **Daily increments applied**: 35 (in strict chronological order, applying `liste_suppression_legi.dat` per increment)
+- **Incremental archives applied**: 35 (in strict chronological order, applying `liste_suppression_legi.dat` per increment)
 - **Date of last increment**: `2026-12-09 21:58:57` (`LEGI_20261209-215857.tar.gz`)
 - **Total archive bytes streamed**: 1,457,840,288 bytes (1.36 GiB)
 

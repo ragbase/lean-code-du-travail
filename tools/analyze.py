@@ -7,13 +7,14 @@ Extracts:
   - Prose references (single, lists, ranges; internal, cross-code, anaphoric)
   - References to laws, decrees, ordinances, and other instruments (recorded & counted)
   - Cross-check with DILA LEGI structured LIENS (CITATION, sens=source)
-  - Faults across all 6 required families/kinds:
-      R1 (missing), R2 (repealed/inactive), R3 (wrong_level / wrong_code),
+  - Faults, by kind:
+      R0 (not yet in force), R1 (missing), R1_typography, R2 (repealed/inactive),
+      R3 (wrong_level / wrong_code / ambiguous_code),
       N1 (duplicate live article number),
       O1 (outdated institution/scheme names in live text),
       D1 (decree coherence: live L calling for a decree with no live R/D in same chapter).
 
-Outputs intermediate analysis JSON in data/analysis.json for Lean generation,
+Outputs intermediate analysis JSON in data/analysis.json.gz for Lean generation,
 precision audit, and final results export.
 """
 
@@ -34,6 +35,8 @@ from legal_tables import (
     O1_SUBSTITUTION_CLAUSES,
     REDIRECT_CLAUSES,
     ROW_OVERRIDES,
+    REPLACEMENT_OVERRIDES,
+    O1_ROW_OVERRIDES,
     ENACTED_BEFORE_START,
     SOURCE_NOT_IN_FORCE,
     citing_nature,
@@ -1865,6 +1868,9 @@ def main() -> int:
                 redirected_by_law, redirect_note = match_redirect_clause(cid, tnum, target_end_date, src_num, written)
             src_not_in_force = SOURCE_NOT_IN_FORCE.get(src_num, "") if is_ancienne_src else ""
             override = ROW_OVERRIDES.get((src_id, cid, tnum))
+            rep_fix = REPLACEMENT_OVERRIDES.get((src_id, cid, tnum))
+            if rep_fix is not None:
+                replacement, note = rep_fix
             frozen_holdover = ""
             if is_ancienne_src and not redirected_by_law and not src_not_in_force:
                 frozen_holdover = "Ordonnance n° 2007-329, art. 13" if src_num.startswith("L") else "Décret n° 2008-244, art. 10"
@@ -1928,7 +1934,7 @@ def main() -> int:
                 frozen_holdover = ""
             basis = ""
             if fault_class == "source_not_in_force":
-                basis = src_not_in_force
+                basis = src_not_in_force or (override[1] if override else "")
             elif override:
                 basis = override[1]
             elif status == "R3_ambiguous_code" and fault_class == "confirmed_fault":
@@ -1984,13 +1990,15 @@ def main() -> int:
                         pat_info["id"], src_num,
                         first_seen_date(version_chains.get((src_num, bool(sec_path) and "ancienne" in sec_path[0].lower()), []), a, om.group(0)),
                     )
+                    o1_fix = O1_ROW_OVERRIDES.get((src_id, pat_info["id"]))
                     o1_candidates.append(
                         {
                             "family": "outdated",
                             "kind": pat_info["id"],
                             "class": "outdated_substituted_by_law" if o1_sub else "outdated_candidate",
                             "outdated_label": pat_info["label"],
-                            "replacement": pat_info["replacement"],
+                            "replacement": o1_fix[0] if o1_fix else pat_info["replacement"],
+                            "note": o1_fix[1] if o1_fix else "",
                             "legal_source": pat_info["source"],
                             "source_article_num": src_num,
                             "source_legiarti": src_id,

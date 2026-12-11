@@ -730,7 +730,7 @@
   {
     "family": "reference",
     "kind": "R1_typography",
-    "class": "typography_fault",
+    "class": "confirmed_fault",
     "subkind": "implicit_cdt",
     "source_article_num": "R7124-19-6",
     "source_legiarti": "LEGIARTI000045699370",
@@ -741,11 +741,11 @@
     "target_num": "L7124-1-5",
     "target_etat": "TYPOGRAPHY",
     "target_end_date": "",
-    "replacement": "L7124-15",
+    "replacement": "L7124-1",
     "redirected_by_law": "",
     "frozen_holdover": "",
     "historical_on_purpose": false,
-    "legal_basis": "",
+    "legal_basis": "Not a typing error: L. 7124-15 is about written advertising. The information duty that the sentence names is in L. 7124-1.",
     "first_seen": "2022-04-30",
     "triage_label": "confirmed_dead",
     "is_range_end": false,
@@ -753,7 +753,7 @@
     "quote": "L'information prévue au dernier alinéa de l'article L. 7124-1-5 est délivrée par tout moyen aux représentants légaux de l'enfant par l'autorité administrative...",
     "ref_source": "text",
     "how_known": "lookup checked by the Lean kernel",
-    "note": "Typography mismatch (hyphen/space/dot); live target is L7124-15 in Code du travail."
+    "note": "The last paragraph of L7124-1 holds the information duty that the sentence names."
   },
   {
     "family": "reference",
@@ -2369,7 +2369,7 @@
     "redirected_by_law": "",
     "frozen_holdover": "Décret n° 2008-244, art. 10",
     "historical_on_purpose": false,
-    "legal_basis": "",
+    "legal_basis": "Loi n° 2014-1554, art. 30 dissolved the Caisse maritime d'allocations familiales and repealed L. 212-3 on 2016-01-01, with no redirect clause. Décret n° 2018-821, art. 3 amended D. 981-4 later and kept the reference.",
     "first_seen": "2004-09-15",
     "triage_label": "confirmed_historical",
     "is_range_end": false,
@@ -3573,7 +3573,7 @@
     "redirected_by_law": "",
     "frozen_holdover": "",
     "historical_on_purpose": false,
-    "legal_basis": "",
+    "legal_basis": "Ord. 2007-329 art. 13 3° keeps 'l'article L. 154-3, en tant qu'il s'applique aux infractions aux dispositions' of L. 148-2 and L. 148-3 only; the penalty for L. 148-1 was repealed on 2008-05-01 by art. 12 I.",
     "first_seen": "1983-07-14",
     "triage_label": "confirmed_historical",
     "is_range_end": false,
@@ -4717,7 +4717,7 @@
     "target_num": "L933-1",
     "target_etat": "ABROGE",
     "target_end_date": "2008-05-01",
-    "replacement": "L934-1",
+    "replacement": "",
     "redirected_by_law": "",
     "frozen_holdover": "",
     "historical_on_purpose": false,
@@ -4729,7 +4729,7 @@
     "quote": "...te de la rupture de son contrat, au titre du droit individuel à la formation prévu à l'article L. 933-1. La durée des droits correspondant à ce reliquat, plafonné à vingt heures par année d'ancienne...",
     "ref_source": "both",
     "how_known": "lookup checked by the Lean kernel",
-    "note": "Moved/replaced by L934-1."
+    "note": "L934-1 is about another subject. No sure replacement."
   },
   {
     "family": "reference",
@@ -4745,7 +4745,7 @@
     "target_num": "L933-4",
     "target_etat": "ABROGE",
     "target_end_date": "2008-05-01",
-    "replacement": "L934-5",
+    "replacement": "",
     "redirected_by_law": "",
     "frozen_holdover": "",
     "historical_on_purpose": false,
@@ -4757,7 +4757,7 @@
     "quote": "...outefois, seule est due une somme correspondant à l'allocation de formation prévue à l'article L. 933-4. Le salarié est placé sous le statut de stagiaire de la formation professionnelle pendant l'e...",
     "ref_source": "both",
     "how_known": "lookup checked by the Lean kernel",
-    "note": "Moved/replaced by L934-5."
+    "note": "L934-5 is about another subject. No sure replacement."
   },
   {
     "family": "reference",
@@ -4773,7 +4773,7 @@
     "target_num": "L933-6",
     "target_etat": "ABROGE",
     "target_end_date": "2008-05-01",
-    "replacement": "L934-6",
+    "replacement": "",
     "redirected_by_law": "",
     "frozen_holdover": "",
     "historical_on_purpose": false,
@@ -4785,7 +4785,7 @@
     "quote": "...ormation destinées à favoriser son reclassement. Par dérogation aux dispositions de l'article L. 933-6, ces actions peuvent notamment être mises en oeuvre et financées par l'utilisation du reliquat...",
     "ref_source": "both",
     "how_known": "lookup checked by the Lean kernel",
-    "note": "Moved/replaced by L934-6."
+    "note": "L934-6 is about another subject. No sure replacement."
   },
   {
     "family": "reference",
@@ -5977,7 +5977,7 @@
     "target_num": "L235-1",
     "target_etat": "ABROGE",
     "target_end_date": "2008-05-01",
-    "replacement": "L235-19",
+    "replacement": "L6235-1",
     "redirected_by_law": "",
     "frozen_holdover": "",
     "historical_on_purpose": false,
@@ -5989,7 +5989,7 @@
     "quote": "Code du travail - art. L235-1 (Ab)",
     "ref_source": "LIENS",
     "how_known": "lookup checked by the Lean kernel",
-    "note": "Moved/replaced by L235-19."
+    "note": "The text in force cites L. 6235-1. The official link points to an old article by mistake."
   },
   {
     "family": "reference",
@@ -6649,7 +6649,7 @@
     "target_num": "L131-2",
     "target_etat": "ABROGE",
     "target_end_date": "2008-05-01",
-    "replacement": "L131-3",
+    "replacement": "",
     "redirected_by_law": "",
     "frozen_holdover": "",
     "historical_on_purpose": false,
@@ -6661,7 +6661,7 @@
     "quote": "...- des personnes employées par les entreprises, employeurs et organismes mentionnés à l'article L. 131-2 occupant moins de onze salariés ; - des personnes effectuant des travaux et services au domic...",
     "ref_source": "both",
     "how_known": "lookup checked by the Lean kernel",
-    "note": "Moved/replaced by L131-3."
+    "note": "L131-3 is about another subject. No sure replacement."
   },
   {
     "family": "reference",
@@ -10933,7 +10933,7 @@
     "target_num": "R524-13",
     "target_etat": "ABROGE",
     "target_end_date": "2008-05-01",
-    "replacement": "R524-12",
+    "replacement": "",
     "redirected_by_law": "Décret n° 2008-244, art. 3",
     "frozen_holdover": "",
     "historical_on_purpose": false,
@@ -10945,7 +10945,7 @@
     "quote": "Pour l'application à la marine marchande des articles R. 524-1 à R. 524-13, le directeur régional des affaires maritimes exerce les attributions conférées au directeur r...",
     "ref_source": "text",
     "how_known": "lookup checked by the Lean kernel",
-    "note": "Moved/replaced by R524-12. Range endpoint (R. 524-1 à R. 524-13); weaker than a standalone repealed reference."
+    "note": "R524-12 is another rule. The redirect clause lands on R2523-6 (review/REDIRECT_LANDINGS.csv)."
   },
   {
     "family": "reference",
@@ -10989,7 +10989,7 @@
     "target_num": "R320-1",
     "target_etat": "ABROGE",
     "target_end_date": "2008-05-01",
-    "replacement": "R320-1-1",
+    "replacement": "",
     "redirected_by_law": "Décret n° 2008-244, art. 3",
     "frozen_holdover": "",
     "historical_on_purpose": false,
@@ -11001,7 +11001,7 @@
     "quote": "Les formalités mentionnées aux articles R. 320-1 à R. 320-5 sont réputées accomplies dès lors qu'il a été satisfait aux obligations prévues par...",
     "ref_source": "text",
     "how_known": "lookup checked by the Lean kernel",
-    "note": "Moved/replaced by R320-1-1."
+    "note": "R320-1-1 is another filing. The redirect clause lands on R1221-3 and R1221-4 (review/REDIRECT_LANDINGS.csv)."
   },
   {
     "family": "reference",
@@ -11185,7 +11185,7 @@
     "target_num": "D4622-4",
     "target_etat": "MISSING_AT_LEVEL",
     "target_end_date": "",
-    "replacement": "L4622-4",
+    "replacement": "R4622-4",
     "redirected_by_law": "",
     "frozen_holdover": "",
     "historical_on_purpose": false,
@@ -11197,7 +11197,7 @@
     "quote": "...ui incombent à l'employeur en matière de : 1° Formalités prévues par les articles D. 4622-1 à D. 4622-4, relatifs aux services de santé au travail, et R. 4624-10 à R. 4624-14, relatifs à l'examen d'...",
     "ref_source": "text",
     "how_known": "lookup checked by the Lean kernel",
-    "note": "Exists live at different level in Code du travail: L4622-4, R4622-4"
+    "note": "The range D. 4622-1 to D. 4622-4 ends at R4622-4, in the same section."
   },
   {
     "family": "reference",
@@ -11269,7 +11269,7 @@
     "target_num": "R2315-1",
     "target_etat": "MISSING_AT_LEVEL",
     "target_end_date": "",
-    "replacement": "L2315-1",
+    "replacement": "D2315-1",
     "redirected_by_law": "",
     "frozen_holdover": "",
     "historical_on_purpose": false,
@@ -11281,7 +11281,7 @@
     "quote": "...sur le fondement de l'article L. 2316-16 sont tenues dans les conditions prévues aux articles R. 2315-1 et suivants.",
     "ref_source": "text",
     "how_known": "lookup checked by the Lean kernel",
-    "note": "Exists live at different level in Code du travail: L2315-1, D2315-1"
+    "note": "D2315-1 holds the video conference conditions that the sentence names."
   },
   {
     "family": "reference",
@@ -11297,7 +11297,7 @@
     "target_num": "D4153-49",
     "target_etat": "ABROGE",
     "target_end_date": "2013-10-14",
-    "replacement": "R4153-49",
+    "replacement": "",
     "redirected_by_law": "",
     "frozen_holdover": "",
     "historical_on_purpose": false,
@@ -11309,7 +11309,7 @@
     "quote": "Code du travail - art. D4153-49",
     "ref_source": "LIENS",
     "how_known": "lookup checked by the Lean kernel",
-    "note": "Level twin R4153-49 is live in Code du travail (old D4153-49 is ABROGE 2013-10-14)."
+    "note": "The text in force cites no article here. The official link is left over from an older version."
   },
   {
     "family": "reference",
@@ -11342,7 +11342,7 @@
   {
     "family": "reference",
     "kind": "R3_wrong_level",
-    "class": "wrong_level",
+    "class": "confirmed_fault",
     "subkind": "implicit_cdt",
     "source_article_num": "D6113-31",
     "source_legiarti": "LEGIARTI000038024724",
@@ -11353,11 +11353,11 @@
     "target_num": "D6113-3",
     "target_etat": "ABROGE",
     "target_end_date": "2019-01-01",
-    "replacement": "R6113-3",
+    "replacement": "D6113-31",
     "redirected_by_law": "",
     "frozen_holdover": "",
     "historical_on_purpose": false,
-    "legal_basis": "",
+    "legal_basis": "Not a level error: R. 6113-3 is about replacing commission members. Old D. 6113-3 is now D. 6113-31, the citing article itself.",
     "first_seen": "2019-01-10",
     "triage_label": "confirmed_dead",
     "is_range_end": false,
@@ -11365,7 +11365,7 @@
     "quote": "...national et interprofessionnel dans les conditions prévues par l'arrêté mentionné à l'article D. 6113-3. Dans ce cadre, elles s'assurent notamment que la délivrance de ces certifications s'effectue...",
     "ref_source": "both",
     "how_known": "lookup checked by the Lean kernel",
-    "note": "Level twin R6113-3 is live in Code du travail (old D6113-3 is ABROGE 2019-01-01)."
+    "note": "Old D6113-3 is now D6113-31, the citing article itself."
   },
   {
     "family": "reference",
@@ -11465,7 +11465,7 @@
     "target_num": "D212-12",
     "target_etat": "ABROGE",
     "target_end_date": "2014-05-28",
-    "replacement": "R212-12",
+    "replacement": "",
     "redirected_by_law": "",
     "frozen_holdover": "Décret n° 2008-244, art. 10",
     "historical_on_purpose": false,
@@ -11477,7 +11477,7 @@
     "quote": "...es publics des ports maritimes de commerce et de pêche. Les articles L. 212-5-1 et D. 212-5 à D. 212-12 du code du travail sont applicables au personnel de ces établissements, sous réserve des dispo...",
     "ref_source": "text",
     "how_known": "lookup checked by the Lean kernel",
-    "note": "Level twin R212-12 is live in Code du travail (old D212-12 is ABROGE 2014-05-28)."
+    "note": "R212-12 is another rule. No sure replacement."
   },
   {
     "family": "reference",
@@ -11729,12 +11729,12 @@
     "quote": "...t constaté que l'émetteur habilité ne respecte pas les dispositions prévues au 1° de l'article D. 1271-13, l'habilitation peut être suspendue ou retirée sur décision du ministre chargé des services à...",
     "ref_source": "both",
     "how_known": "lookup checked by the Lean kernel",
-    "note": "Level twin R1271-13 is live in Code du travail (old D1271-13 is TRANSFERE 2014-07-04)."
+    "note": "Level twin R1271-13 is live in Code du travail (old D1271-13 is TRANSFERE 2014-07-04). R1271-13 has no 1°, and no version since 2008 has one: the pinpoint '1°' matches nothing."
   },
   {
     "family": "reference",
     "kind": "R3_wrong_level",
-    "class": "wrong_level",
+    "class": "confirmed_fault",
     "subkind": "implicit_cdt",
     "source_article_num": "R3122-15",
     "source_legiarti": "LEGIARTI000033539882",
@@ -11745,11 +11745,11 @@
     "target_num": "D4624-42",
     "target_etat": "ABROGE",
     "target_end_date": "2014-07-14",
-    "replacement": "R4624-42",
+    "replacement": "",
     "redirected_by_law": "",
     "frozen_holdover": "",
     "historical_on_purpose": false,
-    "legal_basis": "",
+    "legal_basis": "Not a level error: R. 4624-42 is about unfitness for work. No article in force holds the annual report that the sentence names.",
     "first_seen": "2017-01-01",
     "triage_label": "confirmed_dead",
     "is_range_end": false,
@@ -11757,7 +11757,7 @@
     "quote": "...es travailleurs de nuit, le rapport annuel d'activité du médecin du travail, prévu à l'article D. 4624-42, traite du travail de nuit tel qu'il a été pratiqué dans l'entreprise au cours de l'année cons...",
     "ref_source": "text",
     "how_known": "lookup checked by the Lean kernel",
-    "note": "Level twin R4624-42 is live in Code du travail (old D4624-42 is ABROGE 2014-07-14)."
+    "note": "No article in force holds this annual report. No sure replacement."
   },
   {
     "family": "reference",
@@ -11857,7 +11857,7 @@
     "target_num": "R311-1",
     "target_etat": "ABROGE",
     "target_end_date": "2008-06-05",
-    "replacement": "D311-1",
+    "replacement": "",
     "redirected_by_law": "Décret n° 2008-522, art. 2",
     "frozen_holdover": "",
     "historical_on_purpose": false,
@@ -11869,12 +11869,12 @@
     "quote": "...de l'article L. 3326-1, relèvent du tribunal judiciaire dans les conditions fixées à l'article R. 311-1 du code de l'organisation judiciaire.",
     "ref_source": "both",
     "how_known": "lookup checked by the Lean kernel",
-    "note": "Level twin D311-1 is live in Code de l'organisation judiciaire (old R311-1 is ABROGE 2008-06-05)."
+    "note": "COJ D311-1 is about appeal courts, not this court. The redirect clause lands on COJ R211-3 (review/REDIRECT_LANDINGS.csv)."
   },
   {
     "family": "reference",
     "kind": "R3_wrong_level",
-    "class": "wrong_level",
+    "class": "confirmed_fault",
     "subkind": "explicit",
     "source_article_num": "R4216-28",
     "source_legiarti": "LEGIARTI000054103294",
@@ -11885,11 +11885,11 @@
     "target_num": "D141-1",
     "target_etat": "ABROGE",
     "target_end_date": "2026-07-01",
-    "replacement": "R141-1",
+    "replacement": "R141-12",
     "redirected_by_law": "",
     "frozen_holdover": "",
     "historical_on_purpose": false,
-    "legal_basis": "",
+    "legal_basis": "Not a level error: CCH R. 141-1 defines the fire safety rules. The fire classification is in CCH R. 141-12 since 2026-07-01.",
     "first_seen": "2021-07-01",
     "triage_label": "confirmed_dead",
     "is_range_end": false,
@@ -11897,12 +11897,12 @@
     "quote": "...e construction en fonction de leur comportement au feu, telle qu'elle est définie aux articles D. 141-1 et suivants du code de la construction et de l'habitation et par les arrêtés du ministre de l'...",
     "ref_source": "text",
     "how_known": "lookup checked by the Lean kernel",
-    "note": "Level twin R141-1 is live in Code de la construction et de l'habitation (old D141-1 is ABROGE 2026-07-01)."
+    "note": "CCH R141-12 holds the fire classification since 2026-07-01."
   },
   {
     "family": "reference",
     "kind": "R3_wrong_level",
-    "class": "wrong_level",
+    "class": "confirmed_fault",
     "subkind": "anaphora_meme",
     "source_article_num": "R4216-28",
     "source_legiarti": "LEGIARTI000054103294",
@@ -11913,11 +11913,11 @@
     "target_num": "D141-6",
     "target_etat": "ABROGE",
     "target_end_date": "2026-07-01",
-    "replacement": "R141-6",
+    "replacement": "R141-14",
     "redirected_by_law": "",
     "frozen_holdover": "",
     "historical_on_purpose": false,
-    "legal_basis": "",
+    "legal_basis": "Not a level error: CCH R. 141-6 is about the spread of fire. The ministerial orders are in CCH R. 141-14 since 2026-07-01.",
     "first_seen": "2021-07-01",
     "triage_label": "confirmed_dead",
     "is_range_end": false,
@@ -11925,7 +11925,7 @@
     "quote": "...de l'habitation et par les arrêtés du ministre de l'intérieur pris en application de l'article D. 141-6 de ce même code.",
     "ref_source": "both",
     "how_known": "lookup checked by the Lean kernel",
-    "note": "Level twin R141-6 is live in Code de la construction et de l'habitation (old D141-6 is ABROGE 2026-07-01)."
+    "note": "CCH R141-14 provides the ministerial orders since 2026-07-01."
   },
   {
     "family": "reference",
@@ -12042,7 +12042,7 @@
   {
     "family": "reference",
     "kind": "R3_wrong_level",
-    "class": "wrong_level",
+    "class": "confirmed_fault",
     "subkind": "implicit_cdt",
     "source_article_num": "R5212-2-3",
     "source_legiarti": "LEGIARTI000033310292",
@@ -12053,11 +12053,11 @@
     "target_num": "R5212-1",
     "target_etat": "ABROGE",
     "target_end_date": "2020-01-01",
-    "replacement": "D5212-1",
+    "replacement": "",
     "redirected_by_law": "",
     "frozen_holdover": "",
     "historical_on_purpose": false,
-    "legal_basis": "",
+    "legal_basis": "Not a level error: D. 5212-1 is about the staff count, not the declaration that the sentence names.",
     "first_seen": "2016-10-28",
     "triage_label": "confirmed_dead",
     "is_range_end": false,
@@ -12065,12 +12065,12 @@
     "quote": "...du travail à laquelle l'employeur est tenu d'adresser la déclaration prévue au 2° de l'article R. 5212-1. La demande doit comporter : 1° La raison sociale de l'établissement, ses adresses postale e...",
     "ref_source": "both",
     "how_known": "lookup checked by the Lean kernel",
-    "note": "Level twin D5212-1 is live in Code du travail (old R5212-1 is ABROGE 2020-01-01)."
+    "note": "No sure successor for the declaration that the sentence names."
   },
   {
     "family": "reference",
     "kind": "R3_wrong_level",
-    "class": "wrong_level",
+    "class": "confirmed_fault",
     "subkind": "implicit_cdt",
     "source_article_num": "R5212-2-4",
     "source_legiarti": "LEGIARTI000033310296",
@@ -12081,11 +12081,11 @@
     "target_num": "R5212-1",
     "target_etat": "ABROGE",
     "target_end_date": "2020-01-01",
-    "replacement": "D5212-1",
+    "replacement": "",
     "redirected_by_law": "",
     "frozen_holdover": "",
     "historical_on_purpose": false,
-    "legal_basis": "",
+    "legal_basis": "Not a level error: D. 5212-1 is about the staff count, not the declaration date that the sentence names.",
     "first_seen": "2016-10-28",
     "triage_label": "confirmed_dead",
     "is_range_end": false,
@@ -12093,12 +12093,12 @@
     "quote": "...les mêmes modalités. En l'absence de réponse à sa demande à la date prévue au 2° de l'article R. 5212-1, l'employeur est tenu d'adresser la déclaration annuelle citée à l'article L. 5212-5 à l'assoc...",
     "ref_source": "both",
     "how_known": "lookup checked by the Lean kernel",
-    "note": "Level twin D5212-1 is live in Code du travail (old R5212-1 is ABROGE 2020-01-01)."
+    "note": "No sure successor for the declaration date that the sentence names."
   },
   {
     "family": "reference",
     "kind": "R3_wrong_level",
-    "class": "wrong_level",
+    "class": "confirmed_fault",
     "subkind": "implicit_cdt",
     "source_article_num": "R5522-91",
     "source_legiarti": "LEGIARTI000037561615",
@@ -12109,11 +12109,11 @@
     "target_num": "R5132-34",
     "target_etat": "MISSING_AT_LEVEL",
     "target_end_date": "",
-    "replacement": "D5132-34",
+    "replacement": "",
     "redirected_by_law": "",
     "frozen_holdover": "",
     "historical_on_purpose": false,
-    "legal_basis": "",
+    "legal_basis": "The first paragraph of the same article writes D. 5132-34 for the same list, so the article meant is probably D. 5132-34. But D. 5132-34 limits the sales of insertion workshops and is not an aid: the reference is doubtful at both levels.",
     "first_seen": "2018-11-07",
     "triage_label": "confirmed_dead",
     "is_range_end": false,
@@ -12121,7 +12121,7 @@
     "quote": "...ée les montants spécifiques à Mayotte des aides prévues aux articles R. 5132-8, R. 5132-10-13, R. 5132-34 et R. 5132-37 en fonction de l'évolution du salaire minimum interprofessionnel de croissance e...",
     "ref_source": "text",
     "how_known": "lookup checked by the Lean kernel",
-    "note": "Exists live at different level in Code du travail: D5132-34"
+    "note": "No sure replacement."
   },
   {
     "family": "reference",
@@ -12165,7 +12165,7 @@
     "target_num": "R6332-20",
     "target_etat": "MODIFIE",
     "target_end_date": "2019-01-01",
-    "replacement": "D6332-20",
+    "replacement": "R6332-13",
     "redirected_by_law": "",
     "frozen_holdover": "",
     "historical_on_purpose": false,
@@ -12177,12 +12177,12 @@
     "quote": "Code du travail - art. R6332-20",
     "ref_source": "LIENS",
     "how_known": "lookup checked by the Lean kernel",
-    "note": "Level twin D6332-20 is live in Code du travail (old R6332-20 is MODIFIE 2019-01-01)."
+    "note": "The text in force already cites R. 6332-13. The official link to R. 6332-20 is left over."
   },
   {
     "family": "reference",
     "kind": "R3_wrong_level",
-    "class": "wrong_level",
+    "class": "confirmed_fault",
     "subkind": "implicit_cdt",
     "source_article_num": "R6332-93",
     "source_legiarti": "LEGIARTI000037387850",
@@ -12193,11 +12193,11 @@
     "target_num": "R6323-5",
     "target_etat": "ABROGE",
     "target_end_date": "2019-01-01",
-    "replacement": "D6323-5",
+    "replacement": "",
     "redirected_by_law": "",
     "frozen_holdover": "",
     "historical_on_purpose": false,
-    "legal_basis": "",
+    "legal_basis": "Not a sure level error: D. 6323-5 (same number, level D) now says that the Caisse des Dépôts pays the training costs. It does not set the operator's criteria that the sentence names.",
     "first_seen": "2015-01-01",
     "triage_label": "confirmed_dead",
     "is_range_end": false,
@@ -12205,12 +12205,12 @@
     "quote": "...tées dans le cadre du compte personnel de formation selon les modalités définies par l'article R. 6323-5. Dès leur réception, les fonds mentionnés au premier alinéa sont mutualisés au sein de la sec...",
     "ref_source": "text",
     "how_known": "lookup checked by the Lean kernel",
-    "note": "Level twin D6323-5 is live in Code du travail (old R6323-5 is ABROGE 2019-01-01)."
+    "note": "D6323-5 has the same number, but its rule changed. No sure replacement."
   },
   {
     "family": "reference",
     "kind": "R3_wrong_level",
-    "class": "wrong_level",
+    "class": "confirmed_fault",
     "subkind": "implicit_cdt",
     "source_article_num": "R6332-94",
     "source_legiarti": "LEGIARTI000029630292",
@@ -12221,11 +12221,11 @@
     "target_num": "R6323-5",
     "target_etat": "ABROGE",
     "target_end_date": "2019-01-01",
-    "replacement": "D6323-5",
+    "replacement": "",
     "redirected_by_law": "",
     "frozen_holdover": "",
     "historical_on_purpose": false,
-    "legal_basis": "",
+    "legal_basis": "Not a sure level error: D. 6323-5 (same number, level D) now says that the Caisse des Dépôts pays the training costs. The sentence describes a payment from the operator's funds.",
     "first_seen": "2015-01-01",
     "triage_label": "confirmed_dead",
     "is_range_end": false,
@@ -12233,7 +12233,7 @@
     "quote": "...sées dans le cadre du compte personnel de formation selon les modalités définies par l'article R. 6323-5 ; 2° Au financement des frais prévus à l'article R. 6332-36. Ces frais sont répartis selon le...",
     "ref_source": "both",
     "how_known": "lookup checked by the Lean kernel",
-    "note": "Level twin D6323-5 is live in Code du travail (old R6323-5 is ABROGE 2019-01-01)."
+    "note": "D6323-5 has the same number, but its rule changed. No sure replacement."
   },
   {
     "family": "reference",
@@ -12266,7 +12266,7 @@
   {
     "family": "reference",
     "kind": "R3_wrong_level",
-    "class": "wrong_level",
+    "class": "confirmed_fault",
     "subkind": "implicit_cdt",
     "source_article_num": "R6422-6",
     "source_legiarti": "LEGIARTI000048721667",
@@ -12277,11 +12277,11 @@
     "target_num": "R6412-6",
     "target_etat": "MISSING_AT_LEVEL",
     "target_end_date": "",
-    "replacement": "D6412-6",
+    "replacement": "",
     "redirected_by_law": "",
     "frozen_holdover": "",
     "historical_on_purpose": false,
-    "legal_basis": "",
+    "legal_basis": "Not a level error: D. 6412-6 is about the jury, not the further assessment that the sentence names.",
     "first_seen": "2023-12-29",
     "triage_label": "confirmed_dead",
     "is_range_end": false,
@@ -12289,7 +12289,7 @@
     "quote": "...urs parties de certification pour le passage de l'évaluation complémentaire prévue à l'article R. 6412-6.",
     "ref_source": "text",
     "how_known": "lookup checked by the Lean kernel",
-    "note": "Exists live at different level in Code du travail: D6412-6"
+    "note": "No sure replacement."
   },
   {
     "family": "reference",
@@ -12305,7 +12305,7 @@
     "target_num": "R4622-1",
     "target_etat": "MISSING_AT_LEVEL",
     "target_end_date": "",
-    "replacement": "L4622-1",
+    "replacement": "D4622-1",
     "redirected_by_law": "",
     "frozen_holdover": "",
     "historical_on_purpose": false,
@@ -12317,7 +12317,7 @@
     "quote": "...alariés intermittents au développement de la formation professionnelle continue ; g) Articles R. 4622-1 à R. 4622-4, relatifs à l'organisation du service de santé au travail ; h) Articles R. 4624-1...",
     "ref_source": "text",
     "how_known": "lookup checked by the Lean kernel",
-    "note": "Exists live at different level in Code du travail: L4622-1, D4622-1"
+    "note": "The range R. 4622-1 to R. 4622-4 starts at D4622-1."
   },
   {
     "family": "reference",
@@ -12421,7 +12421,7 @@
     "redirected_by_law": "",
     "frozen_holdover": "",
     "historical_on_purpose": false,
-    "legal_basis": "",
+    "legal_basis": "The version in force since 2026-01-01 removed the words that named the Code de l'organisation judiciaire and kept 'de ce même code'.",
     "first_seen": "2020-01-01",
     "triage_label": "wrong_family",
     "is_range_end": false,
@@ -12434,7 +12434,7 @@
   {
     "family": "reference",
     "kind": "R3_wrong_code",
-    "class": "wrong_code",
+    "class": "confirmed_fault",
     "subkind": "implicit_cdt",
     "source_article_num": "R5221-26",
     "source_legiarti": "LEGIARTI000043320747",
@@ -12449,7 +12449,7 @@
     "redirected_by_law": "",
     "frozen_holdover": "",
     "historical_on_purpose": false,
-    "legal_basis": "",
+    "legal_basis": "No code is named. The sentence repeats a rule of the old L. 313-7 of the Code de l'entrée et du séjour des étrangers (students who move from another EU state), repealed on 2021-05-01. Ordonnance n° 2020-1733, art. 3 can send it to L. 422-4 of that code. The live L. 313-7 there is about another subject.",
     "first_seen": "2019-03-01",
     "triage_label": "confirmed_dead",
     "is_range_end": false,
@@ -12585,7 +12585,7 @@
     "target_num": "délégués du personnel",
     "target_etat": "OUTDATED_TERM",
     "target_end_date": "",
-    "replacement": "comité social et économique (CSE)",
+    "replacement": "",
     "redirected_by_law": "",
     "frozen_holdover": "",
     "historical_on_purpose": false,
@@ -12597,7 +12597,7 @@
     "quote": "...contrôle de l'inspection du travail et donnent lieu à une consultation du comité social et économique, ou à défaut des délégués du personnel, de l'entreprise utilisatrice.",
     "ref_source": "text",
     "how_known": "mechanical candidate",
-    "note": "Replaced by comité social et économique (CSE) (Ordonnance n° 2017-1386 du 22 septembre 2017). Check context for transitional provisions."
+    "note": "The sentence already names the CSE. The old words can be deleted: no new name."
   },
   {
     "family": "outdated",
@@ -12669,7 +12669,7 @@
     "target_num": "associations pour l'emploi dans l'industrie et le commerce",
     "target_etat": "OUTDATED_TERM",
     "target_end_date": "",
-    "replacement": "Pôle emploi (2008) puis France Travail (2024)",
+    "replacement": "",
     "redirected_by_law": "",
     "frozen_holdover": "",
     "historical_on_purpose": false,
@@ -12681,7 +12681,7 @@
     "quote": "Les associations pour l'emploi dans l'industrie et le commerce (Assédic) et l'Union nationale interprofessionnelle pour l'emploi dans l'industrie et le commerce (Unédic) tiennent leu...",
     "ref_source": "text",
     "how_known": "mechanical candidate",
-    "note": "Replaced by Pôle emploi (2008) puis France Travail (2024) (Loi n° 2008-126 du 13 février 2008). Check context for transitional provisions."
+    "note": "The Assédic no longer exist. No successor fits this accounting rule."
   },
   {
     "family": "outdated",
@@ -12697,11 +12697,11 @@
     "target_num": "direction régionale des entreprises, de la concurrence, de la consommation, du travail et de l'emploi",
     "target_etat": "OUTDATED_TERM",
     "target_end_date": "",
-    "replacement": "DREETS (since 1 Apr 2021)",
+    "replacement": "DDETS or DDETS-PP (Paris, 92, 93 and 94: unit of the DRIEETS)",
     "redirected_by_law": "",
     "frozen_holdover": "",
     "historical_on_purpose": false,
-    "legal_basis": "Substituted by law: Décret n° 2020-1545, art. 28 X",
+    "legal_basis": "Substituted by law: Décret n° 2020-1545, art. 28 IX and X 2° (departmental units)",
     "first_seen": "",
     "triage_label": "confirmed_outdated",
     "is_range_end": false,
@@ -12709,7 +12709,7 @@
     "quote": "...nt, de la convention tripartite mentionnée au troisième alinéa de l'article L. 6222-7-1, à l'unité départementale de la direction régionale des entreprises, de la concurrence, de la consommation, du travail et de l'emploi compétente. Cette transmission peut se faire par voie dématérialisée.",
     "ref_source": "text",
     "how_known": "mechanical candidate",
-    "note": "Replaced by DREETS (since 1 Apr 2021) (Décret n° 2020-1545 du 9 décembre 2020). Check context for transitional provisions."
+    "note": "The text names the departmental unit: Décret n° 2020-1545, art. 28 IX and X 2°."
   },
   {
     "family": "outdated",
@@ -12725,11 +12725,11 @@
     "target_num": "direction régionale des entreprises, de la concurrence, de la consommation, du travail et de l'emploi",
     "target_etat": "OUTDATED_TERM",
     "target_end_date": "",
-    "replacement": "DREETS (since 1 Apr 2021)",
+    "replacement": "DDETS or DDETS-PP (Paris, 92, 93 and 94: unit of the DRIEETS)",
     "redirected_by_law": "",
     "frozen_holdover": "",
     "historical_on_purpose": false,
-    "legal_basis": "Substituted by law: Décret n° 2020-1545, art. 28 X",
+    "legal_basis": "Substituted by law: Décret n° 2020-1545, art. 28 IX and X 2° (departmental units)",
     "first_seen": "",
     "triage_label": "confirmed_outdated",
     "is_range_end": false,
@@ -12737,7 +12737,7 @@
     "quote": "Toute modification d'un élément essentiel du contrat fait l'objet d'un avenant transmis à l'unité départementale de la direction régionale des entreprises, de la concurrence, de la consommation, du travail et de l'emploi compétente pour dépôt dans les conditions fixées au présent chapitre.",
     "ref_source": "text",
     "how_known": "mechanical candidate",
-    "note": "Replaced by DREETS (since 1 Apr 2021) (Décret n° 2020-1545 du 9 décembre 2020). Check context for transitional provisions."
+    "note": "The text names the departmental unit: Décret n° 2020-1545, art. 28 IX and X 2°."
   },
   {
     "family": "outdated",
@@ -12753,11 +12753,11 @@
     "target_num": "direction régionale des entreprises, de la concurrence, de la consommation, du travail et de l'emploi",
     "target_etat": "OUTDATED_TERM",
     "target_end_date": "",
-    "replacement": "DREETS (since 1 Apr 2021)",
+    "replacement": "DDETS or DDETS-PP (Paris, 92, 93 and 94: unit of the DRIEETS)",
     "redirected_by_law": "",
     "frozen_holdover": "",
     "historical_on_purpose": false,
-    "legal_basis": "Substituted by law: Décret n° 2020-1545, art. 28 X",
+    "legal_basis": "Substituted by law: Décret n° 2020-1545, art. 28 IX and X 2° (departmental units)",
     "first_seen": "",
     "triage_label": "confirmed_outdated",
     "is_range_end": false,
@@ -12765,7 +12765,7 @@
     "quote": "...avant son terme, l'employeur notifie sans délai la rupture, et par tout moyen approprié, à l'unité départementale de la direction régionale des entreprises, de la concurrence, de la consommation, du travail et de l'emploi.",
     "ref_source": "text",
     "how_known": "mechanical candidate",
-    "note": "Replaced by DREETS (since 1 Apr 2021) (Décret n° 2020-1545 du 9 décembre 2020). Check context for transitional provisions."
+    "note": "The text names the departmental unit: Décret n° 2020-1545, art. 28 IX and X 2°."
   },
   {
     "family": "outdated",
@@ -12865,7 +12865,7 @@
     "target_num": "périodes de professionnalisation",
     "target_etat": "OUTDATED_TERM",
     "target_end_date": "",
-    "replacement": "reconversion ou promotion par alternance (Pro-A)",
+    "replacement": "période de reconversion (since 2026-01-01, L6324-1)",
     "redirected_by_law": "",
     "frozen_holdover": "",
     "historical_on_purpose": false,
@@ -12877,7 +12877,7 @@
     "quote": "...onctions à l'égard de plus de trois salariés bénéficiaires de contrats de professionnalisation ou d'apprentissage ou de périodes de professionnalisation. L'employeur ne peut assurer simultanément le tutorat à l'égard de plus de deux salariés.",
     "ref_source": "text",
     "how_known": "mechanical candidate",
-    "note": "Replaced by reconversion ou promotion par alternance (Pro-A) (Loi n° 2018-771 du 5 septembre 2018). Check context for transitional provisions."
+    "note": "Check that the tutor rule applies to the new scheme."
   },
   {
     "family": "outdated",
@@ -12949,7 +12949,7 @@
     "target_num": "comité d'hygiène, de sécurité et des conditions de travail",
     "target_etat": "OUTDATED_TERM",
     "target_end_date": "",
-    "replacement": "comité social et économique (CSE) / CSSCT",
+    "replacement": "",
     "redirected_by_law": "",
     "frozen_holdover": "",
     "historical_on_purpose": false,
@@ -12961,7 +12961,7 @@
     "quote": "...t de porter atteinte ou de tenter de porter atteinte soit à la constitution, soit à la libre désignation des membres du comité d'hygiène, de sécurité et des conditions de travail, notamment par la méconnaissance des dispositions du livre IV de la deuxième partie relatives à la protection des repré...",
     "ref_source": "text",
     "how_known": "mechanical candidate",
-    "note": "Replaced by comité social et économique (CSE) / CSSCT (Ordonnance n° 2017-1386 du 22 septembre 2017). Check context for transitional provisions."
+    "note": "A criminal text: no text says that it now reads CSE. The offence for the CSE is in L2317-1."
   },
   {
     "family": "outdated",
@@ -12977,7 +12977,7 @@
     "target_num": "Conseil national de l'emploi, de la formation et de l'orientation professionnelles",
     "target_etat": "OUTDATED_TERM",
     "target_end_date": "",
-    "replacement": "France compétences (since 1 Jan 2019)",
+    "replacement": "",
     "redirected_by_law": "",
     "frozen_holdover": "",
     "historical_on_purpose": false,
@@ -12989,7 +12989,7 @@
     "quote": "...valuation des actions dont elle prévoit la mise en œuvre. Avant sa signature, la convention est transmise pour avis au Conseil national de l'emploi, de la formation et de l'orientation professionnelles. Pour son application, la convention fait l'objet de déclinaisons régionales associant les maisons départementales des...",
     "ref_source": "text",
     "how_known": "mechanical candidate",
-    "note": "Replaced by France compétences (since 1 Jan 2019) (Loi n° 2018-771 du 5 septembre 2018). Check context for transitional provisions."
+    "note": "The CNEFOP was abolished on 2019-01-01. We found no body named to give this opinion."
   },
   {
     "family": "outdated",
@@ -13005,7 +13005,7 @@
     "target_num": "Conseil national de l'emploi, de la formation et de l'orientation professionnelles",
     "target_etat": "OUTDATED_TERM",
     "target_end_date": "",
-    "replacement": "France compétences (since 1 Jan 2019)",
+    "replacement": "",
     "redirected_by_law": "",
     "frozen_holdover": "",
     "historical_on_purpose": false,
@@ -13017,7 +13017,7 @@
     "quote": "L'établissement public est dirigé par un directeur général nommé par décret, après avis du Conseil national de l'emploi, de la formation et de l'orientation professionnelles. Il est administré par un conseil d'administration composé de représentants de l'Etat, des régions, des organisations...",
     "ref_source": "text",
     "how_known": "mechanical candidate",
-    "note": "Replaced by France compétences (since 1 Jan 2019) (Loi n° 2018-771 du 5 septembre 2018). Check context for transitional provisions."
+    "note": "The CNEFOP was abolished on 2019-01-01. We found no body named to give this opinion."
   },
   {
     "family": "outdated",
@@ -13593,7 +13593,7 @@
     "target_num": "périodes de professionnalisation",
     "target_etat": "OUTDATED_TERM",
     "target_end_date": "",
-    "replacement": "reconversion ou promotion par alternance (Pro-A)",
+    "replacement": "période de reconversion (since 2026-01-01, L6324-1)",
     "redirected_by_law": "",
     "frozen_holdover": "",
     "historical_on_purpose": false,
@@ -13605,7 +13605,7 @@
     "quote": "...ns d'accueil et d'insertion des jeunes et des adultes dans les entreprises, notamment dans le cadre des contrats ou des périodes de professionnalisation ; 5° Les objectifs en matière d'apprentissage, les priorités à retenir en termes de secteurs, de niveaux et d'effectif...",
     "ref_source": "text",
     "how_known": "mechanical candidate",
-    "note": "Replaced by reconversion ou promotion par alternance (Pro-A) (Loi n° 2018-771 du 5 septembre 2018). Check context for transitional provisions."
+    "note": "The scheme became Pro-A on 2019-01-01, and Pro-A became the période de reconversion on 2026-01-01."
   },
   {
     "family": "outdated",
@@ -13733,7 +13733,7 @@
     "target_num": "période de professionnalisation",
     "target_etat": "OUTDATED_TERM",
     "target_end_date": "",
-    "replacement": "reconversion ou promotion par alternance (Pro-A)",
+    "replacement": "période de reconversion (since 2026-01-01, L6324-1)",
     "redirected_by_law": "",
     "frozen_holdover": "",
     "historical_on_purpose": false,
@@ -13745,7 +13745,7 @@
     "quote": "...tions de mise en œuvre des contrats d'alternance : -les emplois occupés pendant et à l'issue de leur action ou de leur période de professionnalisation ; -les effectifs intéressés par âge, sexe et niveau initial de formation ; -les résultats obtenus en fin d'action ou...",
     "ref_source": "text",
     "how_known": "mechanical candidate",
-    "note": "Replaced by reconversion ou promotion par alternance (Pro-A) (Loi n° 2018-771 du 5 septembre 2018). Check context for transitional provisions."
+    "note": "The scheme became Pro-A on 2019-01-01, and Pro-A became the période de reconversion on 2026-01-01."
   },
   {
     "family": "outdated",
@@ -13761,7 +13761,7 @@
     "target_num": "comité d'hygiène, de sécurité et des conditions de travail",
     "target_etat": "OUTDATED_TERM",
     "target_end_date": "",
-    "replacement": "comité social et économique (CSE) / CSSCT",
+    "replacement": "",
     "redirected_by_law": "",
     "frozen_holdover": "",
     "historical_on_purpose": false,
@@ -13773,7 +13773,7 @@
     "quote": "Les dispositions de l'article L. 2411-13 ne sont pas applicables au fonctionnaire titulaire membre du comité d'hygiène, de sécurité et des conditions de travail d'un établissement de santé, social et médico-social mentionné à l'article 2 de la loi n° 86-33 du 9 janvier 1986 porta...",
     "ref_source": "text",
     "how_known": "mechanical candidate",
-    "note": "Replaced by comité social et économique (CSE) / CSSCT (Ordonnance n° 2017-1386 du 22 septembre 2017). Check context for transitional provisions."
+    "note": "About public hospitals, which have no CSE. No replacement in the Code du travail."
   },
   {
     "family": "outdated",
@@ -13913,7 +13913,7 @@
     "quote": "...onnée à l'article L. 5312-3. Lors de chaque réunion, le conseil d'administration examine le compte rendu d'activité de Pôle emploi préparé par le directeur général. Le conseil d'administration donne en outre son avis sur les projets de lois, d'ordon...",
     "ref_source": "text",
     "how_known": "mechanical candidate",
-    "note": "Replaced by France Travail (since 1 Jan 2024) (Loi n° 2023-1196 du 18 décembre 2023 pour le plein emploi, art. 6). Check context for transitional provisions."
+    "note": "Décret n° 2024-606 art. 8 names 'le dernier alinéa' of R. 5312-6. This was the last paragraph until art. 3 1° i of the same decree added one more (art. 3 1° h also calls it 'dernier alinéa'). The consolidated text probably missed the change. Art. 20 of the decree also renames Pôle emploi in 'all other regulatory texts'. For a lawyer to confirm."
   },
   {
     "family": "outdated",
@@ -13929,11 +13929,11 @@
     "target_num": "direction régionale des entreprises, de la concurrence, de la consommation, du travail et de l'emploi",
     "target_etat": "OUTDATED_TERM",
     "target_end_date": "",
-    "replacement": "DREETS (since 1 Apr 2021)",
+    "replacement": "DDETS or DDETS-PP (Paris, 92, 93 and 94: unit of the DRIEETS)",
     "redirected_by_law": "",
     "frozen_holdover": "",
     "historical_on_purpose": false,
-    "legal_basis": "Substituted by law: Décret n° 2020-1545, art. 28 X",
+    "legal_basis": "Substituted by law: Décret n° 2020-1545, art. 28 IX and X 2° (departmental units)",
     "first_seen": "",
     "triage_label": "confirmed_outdated",
     "is_range_end": false,
@@ -13941,7 +13941,7 @@
     "quote": "L'unité départementale de la direction régionale des entreprises, de la concurrence, de la consommation, du travail et de l'emploi se prononce dans un délai de vingt jours à compter de la réception de l'ensemble des documents mentionnés à l'article D...",
     "ref_source": "text",
     "how_known": "mechanical candidate",
-    "note": "Replaced by DREETS (since 1 Apr 2021) (Décret n° 2020-1545 du 9 décembre 2020). Check context for transitional provisions."
+    "note": "The text names the departmental unit: Décret n° 2020-1545, art. 28 IX and X 2°."
   },
   {
     "family": "outdated",
@@ -13985,7 +13985,7 @@
     "target_num": "congé individuel de formation",
     "target_etat": "OUTDATED_TERM",
     "target_end_date": "",
-    "replacement": "projet de transition professionnelle (CPF de transition)",
+    "replacement": "congé de transition professionnelle",
     "redirected_by_law": "",
     "frozen_holdover": "",
     "historical_on_purpose": false,
@@ -13997,7 +13997,7 @@
     "quote": "...ls peuvent bénéficier, sans condition de délai, dans l'année qui précède ou qui suit l'échéance du plan d'épargne, d'un congé individuel de formation d'une durée maximum de 400 heures en vue de les préparer à la fonction de chef d'entreprise.",
     "ref_source": "text",
     "how_known": "mechanical candidate",
-    "note": "Replaced by projet de transition professionnelle (CPF de transition) (Loi n° 2018-771 du 5 septembre 2018). Check context for transitional provisions."
+    "note": "Décret n° 2018-1332, art. 3 II 2°."
   },
   {
     "family": "outdated",
@@ -14237,11 +14237,11 @@
     "target_num": "direction régionale des entreprises, de la concurrence, de la consommation, du travail et de l'emploi",
     "target_etat": "OUTDATED_TERM",
     "target_end_date": "",
-    "replacement": "DREETS (since 1 Apr 2021)",
+    "replacement": "DDETS or DDETS-PP (II); DREETS (III)",
     "redirected_by_law": "",
     "frozen_holdover": "",
     "historical_on_purpose": false,
-    "legal_basis": "Substituted by law: Décret n° 2020-1545, art. 28 X",
+    "legal_basis": "Substituted by law: Décret n° 2020-1545, art. 28 IX and X 2° (departmental units)",
     "first_seen": "",
     "triage_label": "confirmed_outdated",
     "is_range_end": false,
@@ -14249,7 +14249,7 @@
     "quote": "...le rend nécessaire, intervenir sur le territoire de son unité de contrôle et sur celui de l'unité départementale de la direction régionale des entreprises, de la concurrence, de la consommation, du travail et de l'emploi à laquelle cette unité de contrôle est rattachée. III.-Dans chaque unité de contrôle mentionnée au 4° de l'article R....",
     "ref_source": "text",
     "how_known": "mechanical candidate",
-    "note": "Replaced by DREETS (since 1 Apr 2021) (Décret n° 2020-1545 du 9 décembre 2020). Check context for transitional provisions."
+    "note": "Two mentions: the departmental unit (Décret n° 2020-1545, art. 28 IX and X 2°) and the regional directorate (X 1°)."
   },
   {
     "family": "outdated",

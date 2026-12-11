@@ -22,6 +22,6 @@ def auditAx : CommandElabM Unit := do
         else
           for a in nonStd do
             bad := bad.push s!"{name}:{a}"
-  logInfo m!"ALL theorems (incl. private): {nThm}; zero-axiom: {nClean}; std-only: {nStd}; BAD: {bad.size} {bad.toList.take 20}"
+  logInfo m!"Named theorems (private ones not included): {nThm}; zero-axiom: {nClean}; std-only: {nStd}; BAD: {bad.size} {bad.toList.take 20}"
 
 #eval auditAx

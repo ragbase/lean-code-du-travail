@@ -1,8 +1,8 @@
 """
-Reviewed legal tables used by tools/analyze.py to give each unresolved reference a class.
+Legal tables used by tools/analyze.py to give each unresolved reference a class.
 
-These tables change CLASSES only (Python rules, reviewed by hand). They never change the Lean-checked lookup
-statuses (R0/R1/R2/R3). Every entry quotes the official text it relies on (Journal officiel or Légifrance
+These tables change CLASSES only (Python rules). AI models wrote and checked them against the quoted texts; no lawyer
+has reviewed them. They never change the Lean-checked lookup statuses (R0/R1/R2/R3). Every entry quotes the official text it relies on (Journal officiel or Légifrance
 consolidated version), so a reader can check it. Review notes: review/LEGAL_REVIEW.md.
 
 How a redirect clause applies to one reference (all conditions):
@@ -224,7 +224,26 @@ SOURCE_NOT_IN_FORCE: dict[str, str] = {
 # one paragraph is in force). Key: (source_legiarti, target_code_id, target_num). Value: (class, basis).
 # ---------------------------------------------------------------------------------------------------------------
 ROW_OVERRIDES: dict[tuple[str, str, str], tuple[str, str]] = {
-    # Dead after the redirect: the clause sends the reference to an article that is itself repealed today.
+    # Frozen wording: the target was repealed after the freeze (counted as broken, see FROZEN_REAL_DEAD).
+    ("LEGIARTI000037456714", "LEGITEXT000006073189", "L212-3"): (
+        "frozen_holdover",
+        "Loi n° 2014-1554, art. 30 dissolved the Caisse maritime d'allocations familiales and repealed L. 212-3 on "
+        "2016-01-01, with no redirect clause. Décret n° 2018-821, art. 3 amended D. 981-4 later and kept the reference.",
+    ),
+    # No code is named, and the live article with this number in the other code is about another subject.
+    ("LEGIARTI000043320747", CDT, "L313-7"): (
+        "confirmed_fault",
+        "No code is named. The sentence repeats a rule of the old L. 313-7 of the Code de l'entrée et du séjour des "
+        "étrangers (students who move from another EU state), repealed on 2021-05-01. Ordonnance n° 2020-1733, art. 3 "
+        "can send it to L. 422-4 of that code. The live L. 313-7 there is about another subject.",
+    ),
+    # No code is named: the class stays, the reason is written down.
+    ("LEGIARTI000053223972", CDT, "R123-16"): (
+        "wrong_code",
+        "The version in force since 2026-01-01 removed the words that named the Code de l'organisation judiciaire "
+        "and kept 'de ce même code'.",
+    ),
+    # Dead after the redirect: the clause sends the reference to an article that is itself repealed on the snapshot date.
     ("LEGIARTI000018519010", "LEGITEXT000006072051", "15-1"): (
         "confirmed_fault",
         "Ord. 2010-1307 art. 3 redirects it to Code des transports L. 5542-6, but Loi 2019-1428 art. 135 repealed "
@@ -235,7 +254,7 @@ ROW_OVERRIDES: dict[tuple[str, str, str], tuple[str, str]] = {
         "Décret 2016-1903 art. 3 redirects it to CPMIVG D. 614-2, but Décret 2018-894 art. 4 repealed D. 614-2 with "
         "no redirect clause: dead after the redirect.",
     ),
-    # Found by the round-3 sweep of all 48 redirected rows (official CONCORDE links followed to today).
+    # Found by following the official CONCORDE links of all 51 rows that a clause covers to the snapshot date.
     ("LEGIARTI000006651052", CDT, "L435-1"): (
         "confirmed_fault",
         "Ord. 2007-329 art. 3 redirects it to L. 2327-1, L. 2327-12 and L. 2327-18 (comité central d'entreprise), but "
@@ -252,6 +271,54 @@ ROW_OVERRIDES: dict[tuple[str, str, str], tuple[str, str]] = {
         "Ord. 2007-329 art. 13 3° keeps 'l'article L. 154-3, en tant qu'il s'applique aux infractions aux dispositions' "
         "of L. 148-2 and L. 148-3 only; the penalty for L. 148-1 was repealed on 2008-05-01 by art. 12 I.",
     ),
+    # Found by independent readings of every proposed new article (11 Dec 2026): not a level or typing error.
+    ("LEGIARTI000045699370", CDT, "L7124-1-5"): (
+        "confirmed_fault",
+        "Not a typing error: L. 7124-15 is about written advertising. The information duty that the sentence names is in L. 7124-1.",
+    ),
+    ("LEGIARTI000038024724", CDT, "D6113-3"): (
+        "confirmed_fault",
+        "Not a level error: R. 6113-3 is about replacing commission members. Old D. 6113-3 is now D. 6113-31, the citing article itself.",
+    ),
+    ("LEGIARTI000033539882", CDT, "D4624-42"): (
+        "confirmed_fault",
+        "Not a level error: R. 4624-42 is about unfitness for work. No article in force holds the annual report that the sentence names.",
+    ),
+    ("LEGIARTI000054103294", "LEGITEXT000006074096", "D141-1"): (
+        "confirmed_fault",
+        "Not a level error: CCH R. 141-1 defines the fire safety rules. The fire classification is in CCH R. 141-12 since 2026-07-01.",
+    ),
+    ("LEGIARTI000054103294", "LEGITEXT000006074096", "D141-6"): (
+        "confirmed_fault",
+        "Not a level error: CCH R. 141-6 is about the spread of fire. The ministerial orders are in CCH R. 141-14 since 2026-07-01.",
+    ),
+    ("LEGIARTI000033310292", CDT, "R5212-1"): (
+        "confirmed_fault",
+        "Not a level error: D. 5212-1 is about the staff count, not the declaration that the sentence names.",
+    ),
+    ("LEGIARTI000033310296", CDT, "R5212-1"): (
+        "confirmed_fault",
+        "Not a level error: D. 5212-1 is about the staff count, not the declaration date that the sentence names.",
+    ),
+    ("LEGIARTI000037561615", CDT, "R5132-34"): (
+        "confirmed_fault",
+        "The first paragraph of the same article writes D. 5132-34 for the same list, so the article meant is probably D. 5132-34. "
+        "But D. 5132-34 limits the sales of insertion workshops and is not an aid: the reference is doubtful at both levels.",
+    ),
+    ("LEGIARTI000037387850", CDT, "R6323-5"): (
+        "confirmed_fault",
+        "Not a sure level error: D. 6323-5 (same number, level D) now says that the Caisse des Dépôts pays the training "
+        "costs. It does not set the operator's criteria that the sentence names.",
+    ),
+    ("LEGIARTI000029630292", CDT, "R6323-5"): (
+        "confirmed_fault",
+        "Not a sure level error: D. 6323-5 (same number, level D) now says that the Caisse des Dépôts pays the training "
+        "costs. The sentence describes a payment from the operator's funds.",
+    ),
+    ("LEGIARTI000048721667", CDT, "R6412-6"): (
+        "confirmed_fault",
+        "Not a level error: D. 6412-6 is about the jury, not the further assessment that the sentence names.",
+    ),
     # DILA data error: the whole target is shown deferred, but only parts of it are.
     ("LEGIARTI000055060582", CDT, "R6323-18-11-1"): (
         "not_yet_in_force",
@@ -264,7 +331,7 @@ ROW_OVERRIDES: dict[tuple[str, str, str], tuple[str, str]] = {
 # Deferred amendments. Rule (c) asks whether the reference was in the citing text when the clause took effect. The
 # local data dates a version by its entry into force; an amendment enacted before the clause but in force after it
 # was already in the law. Key: (source article number, start date of the first version that holds the reference).
-# Value: (date the amending text was enacted, basis). Found by the round-3 sweep of every row refused on date.
+# Value: (date the amending text was enacted, basis). Found by checking every row refused on date.
 # ---------------------------------------------------------------------------------------------------------------
 ENACTED_BEFORE_START: dict[tuple[str, str], tuple[str, str]] = {
     ("L143-11-7", "2012-01-01"): (
@@ -279,6 +346,19 @@ ENACTED_BEFORE_START: dict[tuple[str, str], tuple[str, str]] = {
 # source nature is in scope, and the old name was already in the source text when the clause took effect.
 # ---------------------------------------------------------------------------------------------------------------
 O1_SUBSTITUTION_CLAUSES: list[dict] = [
+    {
+        "name": "Décret n° 2020-1545, art. 28 IX and X 2° (departmental units)",
+        "quote": (
+            "les références à \"l'unité départementale de la direction régionale des entreprises, de la concurrence, de "
+            "la consommation, du travail et de l'emploi\" [...] sont remplacées par une référence à la \"direction "
+            "départementale de l'emploi, du travail et des solidarités\" ou à la \"direction départementale de "
+            "l'emploi, du travail, des solidarités et de la protection des populations\"."
+        ),
+        "subkinds": ["O1_direccte"],
+        "scope": "regulatory",
+        "effective": "2021-04-01",
+        "sources": ["D6275-1", "D6275-4", "D6275-5", "R6275-3", "R8122-10"],
+    },
     {
         "name": "Décret n° 2020-1545, art. 28 X",
         "quote": (
@@ -317,6 +397,151 @@ O1_SUBSTITUTION_CLAUSES: list[dict] = [
         "sources": ["R6341-22"],
     },
 ]
+
+
+# ---------------------------------------------------------------------------------------------------------------
+# Proposals that the mechanical rules get wrong (for example: the same number at another level covers another
+# subject). Key: (source_legiarti, target_code_id, target_num). Value: (replacement or "", note).
+# ---------------------------------------------------------------------------------------------------------------
+REPLACEMENT_OVERRIDES: dict[tuple[str, str, str], tuple[str, str]] = {
+    ("LEGIARTI000029183387", CDT, "D1271-13"): (
+        "R1271-13",
+        "Level twin R1271-13 is live in Code du travail (old D1271-13 is TRANSFERE 2014-07-04). "
+        "R1271-13 has no 1°, and no version since 2008 has one: the pinpoint '1°' matches nothing.",
+    ),
+    ("LEGIARTI000045699370", CDT, "L7124-1-5"): (
+        "L7124-1",
+        "The last paragraph of L7124-1 holds the information duty that the sentence names.",
+    ),
+    ("LEGIARTI000018124959", CDT, "L933-1"): (
+        "",
+        "L934-1 is about another subject. No sure replacement.",
+    ),
+    ("LEGIARTI000018124959", CDT, "L933-4"): (
+        "",
+        "L934-5 is about another subject. No sure replacement.",
+    ),
+    ("LEGIARTI000018124959", CDT, "L933-6"): (
+        "",
+        "L934-6 is about another subject. No sure replacement.",
+    ),
+    ("LEGIARTI000046781718", CDT, "L235-1"): (
+        "L6235-1",
+        "The text in force cites L. 6235-1. The official link points to an old article by mistake.",
+    ),
+    ("LEGIARTI000006650986", CDT, "L131-2"): (
+        "",
+        "L131-3 is about another subject. No sure replacement.",
+    ),
+    ("LEGIARTI000018519102", CDT, "R524-13"): (
+        "",
+        "R524-12 is another rule. The redirect clause lands on R2523-6 (review/REDIRECT_LANDINGS.csv).",
+    ),
+    ("LEGIARTI000018519010", CDT, "R320-1"): (
+        "",
+        "R320-1-1 is another filing. The redirect clause lands on R1221-3 and R1221-4 (review/REDIRECT_LANDINGS.csv).",
+    ),
+    ("LEGIARTI000038251781", CDT, "D4622-4"): (
+        "R4622-4",
+        "The range D. 4622-1 to D. 4622-4 ends at R4622-4, in the same section.",
+    ),
+    ("LEGIARTI000036434443", CDT, "R2315-1"): (
+        "D2315-1",
+        "D2315-1 holds the video conference conditions that the sentence names.",
+    ),
+    ("LEGIARTI000028058766", CDT, "D4153-49"): (
+        "",
+        "The text in force cites no article here. The official link is left over from an older version.",
+    ),
+    ("LEGIARTI000038024724", CDT, "D6113-3"): (
+        "D6113-31",
+        "Old D6113-3 is now D6113-31, the citing article itself.",
+    ),
+    ("LEGIARTI000018519134", CDT, "D212-12"): (
+        "",
+        "R212-12 is another rule. No sure replacement.",
+    ),
+    ("LEGIARTI000033539882", CDT, "D4624-42"): (
+        "",
+        "No article in force holds this annual report. No sure replacement.",
+    ),
+    ("LEGIARTI000039344704", "LEGITEXT000006071164", "R311-1"): (
+        "",
+        "COJ D311-1 is about appeal courts, not this court. The redirect clause lands on COJ R211-3 (review/REDIRECT_LANDINGS.csv).",
+    ),
+    ("LEGIARTI000054103294", "LEGITEXT000006074096", "D141-1"): (
+        "R141-12",
+        "CCH R141-12 holds the fire classification since 2026-07-01.",
+    ),
+    ("LEGIARTI000054103294", "LEGITEXT000006074096", "D141-6"): (
+        "R141-14",
+        "CCH R141-14 provides the ministerial orders since 2026-07-01.",
+    ),
+    ("LEGIARTI000033310292", CDT, "R5212-1"): (
+        "",
+        "No sure successor for the declaration that the sentence names.",
+    ),
+    ("LEGIARTI000033310296", CDT, "R5212-1"): (
+        "",
+        "No sure successor for the declaration date that the sentence names.",
+    ),
+    ("LEGIARTI000037561615", CDT, "R5132-34"): (
+        "",
+        "No sure replacement.",
+    ),
+    ("LEGIARTI000045987445", CDT, "R6332-20"): (
+        "R6332-13",
+        "The text in force already cites R. 6332-13. The official link to R. 6332-20 is left over.",
+    ),
+    ("LEGIARTI000037387850", CDT, "R6323-5"): (
+        "",
+        "D6323-5 has the same number, but its rule changed. No sure replacement.",
+    ),
+    ("LEGIARTI000029630292", CDT, "R6323-5"): (
+        "",
+        "D6323-5 has the same number, but its rule changed. No sure replacement.",
+    ),
+    ("LEGIARTI000048721667", CDT, "R6412-6"): (
+        "",
+        "No sure replacement.",
+    ),
+    ("LEGIARTI000049816490", CDT, "R4622-1"): (
+        "D4622-1",
+        "The range R. 4622-1 to R. 4622-4 starts at D4622-1.",
+    ),
+}
+
+# ---------------------------------------------------------------------------------------------------------------
+# Old body and scheme names where the general new name is wrong for this sentence.
+# Key: (source_legiarti, subkind). Value: (new name or "", note).
+# ---------------------------------------------------------------------------------------------------------------
+_DDETS = "DDETS or DDETS-PP (Paris, 92, 93 and 94: unit of the DRIEETS)"
+_UNIT_NOTE = "The text names the departmental unit: Décret n° 2020-1545, art. 28 IX and X 2°."
+_RECONVERSION = "période de reconversion (since 2026-01-01, L6324-1)"
+O1_ROW_OVERRIDES: dict[tuple[str, str], tuple[str, str]] = {
+    ("LEGIARTI000043128498", "O1_dp"): ("", "The sentence already names the CSE. The old words can be deleted: no new name."),
+    ("LEGIARTI000018524686", "O1_assedic"): ("", "The Assédic no longer exist. No successor fits this accounting rule."),
+    ("LEGIARTI000039789744", "O1_direccte"): (_DDETS, _UNIT_NOTE),
+    ("LEGIARTI000039789750", "O1_direccte"): (_DDETS, _UNIT_NOTE),
+    ("LEGIARTI000039789752", "O1_direccte"): (_DDETS, _UNIT_NOTE),
+    ("LEGIARTI000039789748", "O1_direccte"): (_DDETS, _UNIT_NOTE),
+    ("LEGIARTI000031650422", "O1_direccte"): (
+        "DDETS or DDETS-PP (II); DREETS (III)",
+        "Two mentions: the departmental unit (Décret n° 2020-1545, art. 28 IX and X 2°) and the regional directorate (X 1°).",
+    ),
+    ("LEGIARTI000018523013", "O1_periode_pro"): (_RECONVERSION, "Check that the tutor rule applies to the new scheme."),
+    ("LEGIARTI000036483408", "O1_periode_pro"): (_RECONVERSION, "The scheme became Pro-A on 2019-01-01, and Pro-A became the période de reconversion on 2026-01-01."),
+    ("LEGIARTI000049905537", "O1_periode_pro"): (_RECONVERSION, "The scheme became Pro-A on 2019-01-01, and Pro-A became the période de reconversion on 2026-01-01."),
+    ("LEGIARTI000031013536", "O1_chsct"): ("", "A criminal text: no text says that it now reads CSE. The offence for the CSE is in L2317-1."),
+    ("LEGIARTI000018534982", "O1_chsct"): ("", "About public hospitals, which have no CSE. No replacement in the Code du travail."),
+    ("LEGIARTI000028698778", "O1_cncp_cnefop_fpspp"): ("", "The CNEFOP was abolished on 2019-01-01. We found no body named to give this opinion."),
+    ("LEGIARTI000033370910", "O1_cncp_cnefop_fpspp"): ("", "The CNEFOP was abolished on 2019-01-01. We found no body named to give this opinion."),
+    ("LEGIARTI000038031779", "O1_cif"): ("congé de transition professionnelle", "Décret n° 2018-1332, art. 3 II 2°."),
+    ("LEGIARTI000049816469", "O1_pole_emploi"): (
+        "France Travail (since 1 Jan 2024)",
+        "Décret n° 2024-606 art. 8 names 'le dernier alinéa' of R. 5312-6. This was the last paragraph until art. 3 1° i of the same decree added one more (art. 3 1° h also calls it 'dernier alinéa'). The consolidated text probably missed the change. Art. 20 of the decree also renames Pôle emploi in 'all other regulatory texts'. For a lawyer to confirm.",
+    ),
+}
 
 
 def citing_nature(src_num: str) -> str:

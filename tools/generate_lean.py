@@ -9,7 +9,7 @@ Emits:
   - CodeDuTravail/Index/Inact00..15.lean  (256-bucket inactive-only index)
   - CodeDuTravail/Index/Other00..15.lean  (256-bucket live stems across all 110 other codes)
   - CodeDuTravail/Index/Compact00..15.lean (256-bucket compact live keys for R1_typography)
-  - CodeDuTravail/Index/Future.lean       (balanced NatTree for R0_not_yet_in_force)
+  - CodeDuTravail/Index/Future.lean       (256-bucket index for R0_not_yet_in_force)
   - CodeDuTravail/Index/All.lean          (assembles Bucket256 indexes + propositional Valid theorems + countCode0)
   - CodeDuTravail/Structure.lean          (CDT live list with dates/states, inForceAt, liveIdx coverage, N1 = 0)
   - CodeDuTravail/Decrees.lean            (D1 chapter-prefix + cross-chapter R/D citation completeness)
@@ -508,7 +508,7 @@ def main() -> int:
             f"sectionStr := {lean_str(rec['section_str'])} }}"
         )
 
-    # Emit 16 small Structure chunk files so parallel compilation is fast!
+    # Emit 32 small Structure chunk files so parallel compilation is fast!
     struct_dir = LEAN_DIR / "Structure"
     struct_dir.mkdir(parents=True, exist_ok=True)
     for old in struct_dir.glob("*.lean"):
@@ -868,7 +868,7 @@ def main() -> int:
     }
     (DATA_DIR / "lean_manifest.json").write_text(json.dumps(manifest, indent=2), encoding="utf-8")
     print(
-        f"DONE generating Lean 4 project ({len(shard_names)} shards + 65 index modules + 16 Structure chunks + Structure + Provenance + Decrees).",
+        f"DONE generating Lean 4 project ({len(shard_names)} shards + 65 index modules + 32 Structure chunks + Structure + Provenance + Decrees).",
         flush=True,
     )
     return 0

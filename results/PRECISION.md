@@ -4,12 +4,17 @@ Reproducible seeded sample drawn by `python3 tools/precision_sample.py --seed 20
 
 ## Summary
 
-Each sampled row was read blind twice, from the article text, without our class (160 readings in all). Each reading chose one label: correct reference, dead reference, redirected by a written clause, not a reference, outdated name, outdated name substituted by a clause, wrong level, typography, source not in force, unclear.
+AI models read each sampled row blind twice, from the article text, without our class (160 readings in all). No lawyer reviewed these readings. Each reading chose one label: correct reference, dead reference, redirected by a written clause, not a reference, outdated name, outdated name substituted by a clause, wrong level, typography, source not in force, unclear.
 
-| Sample | Size | Faithful to the official data | Same class as ours | Same answer to "fault or not" |
-|---|---:|---:|---:|---:|
-| Random faults (`F01`-`F40`) | 40 | **40 / 40** | **33 / 40** (1 split) | **39 / 40** |
-| Random resolved (`R01`-`R40`) | 40 | **40 / 40** (38 in the prose, 2 in the DILA links only) | **36 / 40** (1 split) | **39 / 40** |
+| Sample | Size | Faithful to the official data | Same class as ours |
+|---|---:|---:|---:|
+| Random faults (`F01`-`F40`) | 40 | **40 / 40** | **33 / 40** (1 split) |
+| Random resolved (`R01`-`R40`) | 40 | **40 / 40** (38 in the prose, 2 in the DILA links only) | **36 / 40** (1 split) |
+
+Broken or not, with the rule of the README count:
+- 20 of the 40 fault rows count as broken. Both readings call 19 of them broken (dead reference, wrong level or typography). The exception is `F36`.
+- The 20 other fault rows do not count. Both readings call 2 of them dead: `F24` and `F34`, old-code articles with frozen wording (`frozen_holdover`). The label list had no label for such a row, so "dead reference" counts as the same class in the table above.
+- Of the 40 resolved references, both readings call 1 wrong: `R18`.
 
 Classes in the fault sample: `confirmed_fault` 17 (3 of them range endpoints), `redirected_by_law` 6, `outdated_substituted_by_law` 5, `liens_metadata_rot` 4 (DILA XML only, not in the prose), `wrong_level` 3, `frozen_holdover` 2, `source_not_in_force` 1, `outdated_candidate` 1, `weak_decree_candidate` 1.
 
@@ -17,13 +22,13 @@ The rows that differ:
 - `F02`, `F03` (DIRECCTE): the readings said "outdated name". Décret 2020-1545 art. 28 X renames the DIRECCTE in all regulatory texts in force on 1 April 2021, so our class `outdated_substituted_by_law` stays.
 - `F15` (`L2141-12`): a decree candidate (`D1`), not a reference. The label list had no label for it.
 - `F23` (`D5213-93 -> D5313-88`) and `F31` (`L8114-2 -> Code pénal L433-6`): the readings said "typography". We say dead and wrong level. All agree that the reference is wrong; only the subtype differs.
-- `F36` (`L5424-14 -> Code civil 2101`): both readings said "redirected by a written clause". We keep it a fault (rule (c), `results/KNOWN_LIMITS.md` section 10). This is the one "fault or not" difference among the faults.
+- `F36` (`L5424-14 -> Code civil 2101`): both readings said "redirected by a written clause". We keep it a fault (rule (c), `results/KNOWN_LIMITS.md` section 10).
 - `F38`: split (one reading agrees with our class).
-- `R18` (`L7122-3 -> L7122-17`): the reference is extracted right, but the law cites the wrong article: the decree it means is in L7122-18 (`results/KNOWN_LIMITS.md` section 7). This is the one "fault or not" difference among the resolved rows.
+- `R18` (`L7122-3 -> L7122-17`): the reference is extracted right, but the law cites the wrong article: the decree it means is in L7122-18 (`results/KNOWN_LIMITS.md` section 7). It is a fault that the existence check cannot see.
 - `R23`, `R30`: links found only in the DILA metadata. Both are DILA errors (`results/KNOWN_LIMITS.md` section 8).
 - `R08`: split (content drift, `results/KNOWN_LIMITS.md` section 7).
 
-In the tables below, TP means that the row is faithful to the official text: the reference is there, and its lookup status is right.
+In the tables below, TP means that the row matches the official data and that its lookup status is right. For a row marked LIENS, the reference is in the official link data and not in the article text.
 
 ## 40 Random Faults (`F01`-`F40`)
 
@@ -55,7 +60,7 @@ In the tables below, TP means that the row is faithful to the official text: the
 | F24 | `R2_repealed` | `frozen_holdover` | [R742-7](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000018519023) (`LEGIARTI000018519023`) | Code du travail `L523-1` | `both` | TP as frozen holdover (Décret 2008-244 art. 10; a regulatory text citing an old `L` article is covered by no redirect clause) |
 | F25 | `R2_repealed` | `redirected_by_law` | [R742-39](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000018519010) (`LEGIARTI000018519010`) | Code du travail maritime `11` | `text` | TP (target in the Code du travail maritime, repealed 2010-12-01; redirected by Ordonnance n° 2010-1307, art. 3; landing in `review/REDIRECT_LANDINGS.csv`) |
 | F26 | `R2_repealed` | `confirmed_fault` | [R5141-12](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000034728034) (`LEGIARTI000034728034`) | Code de la sécurité sociale `L161-1-1` | `both` | TP (confirmed fault) |
-| F27 | `R3_wrong_level` | `wrong_level` | [R7122-16](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049816490) (`LEGIARTI000049816490`) | Code du travail `R4622-1` | `text` | TP (wrong level -> L4622-1) |
+| F27 | `R3_wrong_level` | `wrong_level` | [R7122-16](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049816490) (`LEGIARTI000049816490`) | Code du travail `R4622-1` | `text` | TP (wrong level -> D4622-1) |
 | F28 | `R2_repealed` | `confirmed_fault` | [R3262-46](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000018533419) (`LEGIARTI000018533419`) | Code du travail `R3262-20` | `both` | TP (confirmed fault) |
 | F29 | `R3_wrong_level` | `redirected_by_law` | [R3326-1](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000039344704) (`LEGIARTI000039344704`) | Code de l'organisation judiciaire `R311-1` | `both` | TP (old Code de l'organisation judiciaire article; redirected by Décret n° 2008-522, art. 2; landing in `review/REDIRECT_LANDINGS.csv`) |
 | F30 | `R2_repealed` | `confirmed_fault` | [R5141-12](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000034728034) (`LEGIARTI000034728034`) | Code du travail `R5141-11` | `both` | TP (confirmed fault) |
@@ -96,14 +101,14 @@ In the tables below, TP means that the row is faithful to the official text: the
 | R20 | [D6123-2](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053790106) (`LEGIARTI000053790106`) | Code du travail `R6123-3` | `both` | `implicit_cdt` | TP (verified in prose & bound to right code) |
 | R21 | [L7211-1](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006904674) (`LEGIARTI000006904674`) | Code du travail `L7211-2` | `both` | `implicit_cdt` | TP (verified in prose & bound to right code) |
 | R22 | [D6323-19-2](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000041541581) (`LEGIARTI000041541581`) | Code du travail `D6323-21-2` | `both` | `implicit_cdt` | TP (verified in prose & bound to right code) |
-| R23 | [R5141-28](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000018526227) (`LEGIARTI000018526227`) | Code du travail `R5141-3` | `LIENS` | `legi_lien` | LIENS-only XML artifact (prose cites L. 5141-3; R5141-3 live) |
+| R23 | [R5141-28](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000018526227) (`LEGIARTI000018526227`) | Code du travail `R5141-3` | `LIENS` | `legi_lien` | TP as LIENS-only XML artifact (prose cites L. 5141-3; R5141-3 live) |
 | R24 | [L3314-2](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038589716) (`LEGIARTI000038589716`) | Code du travail `L3315-3` | `text` | `implicit_cdt` | TP (verified in prose & bound to right code) |
 | R25 | [D3324-13](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000018533264) (`LEGIARTI000018533264`) | Code du travail `D3324-10` | `both` | `implicit_cdt` | TP (verified in prose & bound to right code) |
 | R26 | [R7343-89](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000046322163) (`LEGIARTI000046322163`) | Code du travail `L7343-34` | `both` | `implicit_cdt` | TP (verified in prose & bound to right code) |
 | R27 | [L6331-53](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045178361) (`LEGIARTI000045178361`) | Code du travail `L6313-1` | `both` | `implicit_cdt` | TP (verified in prose & bound to right code) |
 | R28 | [D3345-5](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000046816584) (`LEGIARTI000046816584`) | Code du travail `D2231-5` | `both` | `implicit_cdt` | TP (verified in prose & bound to right code) |
 | R29 | [L7343-13](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043405447) (`LEGIARTI000043405447`) | Code du travail `L7345-1` | `both` | `implicit_cdt` | TP (verified in prose & bound to right code) |
-| R30 | [R7123-33](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000018521558) (`LEGIARTI000018521558`) | Code du travail `L7123-32` | `LIENS` | `legi_lien` | LIENS-only XML artifact (prose cites R. 7123-32; L7123-32 live) |
+| R30 | [R7123-33](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000018521558) (`LEGIARTI000018521558`) | Code du travail `L7123-32` | `LIENS` | `legi_lien` | TP as LIENS-only XML artifact (prose cites R. 7123-32; L7123-32 live) |
 | R31 | [D5316-4](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049776770) (`LEGIARTI000049776770`) | Code du travail `D5316-2` | `both` | `implicit_cdt` | TP (verified in prose & bound to right code) |
 | R32 | [R2623-1](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000018534706) (`LEGIARTI000018534706`) | Code du travail `L2623-1` | `both` | `implicit_cdt` | TP (verified in prose & bound to right code) |
 | R33 | [R3332-13-1](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000031588636) (`LEGIARTI000031588636`) | Code monétaire et financier `L214-163` | `both` | `anaphora_meme` | TP (verified in prose & bound to right code) |

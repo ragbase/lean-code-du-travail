@@ -242,7 +242,8 @@ def main() -> int:
                 "quote": o["quote"],
                 "ref_source": "text",
                 "how_known": "mechanical candidate",
-                "note": f"Replaced by {o['replacement']} ({o['legal_source']}). Check context for transitional provisions.",
+                "note": o.get("note")
+                or f"Replaced by {o['replacement']} ({o['legal_source']}). Check context for transitional provisions.",
             }
         )
 
@@ -405,7 +406,7 @@ def main() -> int:
                 "historical_on_purpose": len(r2_historical),
                 "redirected_by_law": len(r2_redirected),
                 "frozen_holdover": len(r2_frozen),
-                "with_transfere_replacement": sum(1 for r in r2_all if r.get("replacement")),
+                "with_replacement": sum(1 for r in r2_all if r.get("replacement")),
                 "by_class": dict(sorted(r2_by_class.items())),
             },
             "reference_by_class": dict(sorted(Counter(r["class"] for r in ref_faults).items())),
@@ -431,7 +432,7 @@ def main() -> int:
             "compact_live_index_keys": manifest["compact_live_index_keys"],
             "reference_shards": len(manifest["shard_names"]),
             "total_lean_modules": lean_modules,
-            "total_public_theorems": lean_pub_thms,
+            "total_named_theorems": lean_pub_thms,
         },
     }
 
