@@ -125,7 +125,7 @@ We extracted **{fmt(refs['total_code_refs'])}** references to articles of codes 
 | Broken reference | Count | Example |
 |---|---:|---|
 | Cites an article that is not in force: repealed, renumbered or never in force (`confirmed_fault`) | **{bc['confirmed_fault']}** | `D5134-2` cites `L5134-3`, repealed in 2015 |
-| Cites the wrong level: `D` for `R`, `R` for `L`, and so on (`wrong_level`) | **{bc['wrong_level']}** | `R5134-21` cites `D5134-14`; the article is `R5134-14` |
+| Cites the wrong level: `D` for `R`, `R` for `D`, and so on (`wrong_level`) | **{bc['wrong_level']}** | `R5134-21` cites `D5134-14`; the article is `R5134-14` |
 | Cites an article of another code and does not name the code (`wrong_code`) | **{bc['wrong_code']}** | `D8222-5` cites `L. 243-15` of the Code de la sécurité sociale |
 | Typography: a hyphen or a space is missing or extra (`typography_fault`) | **{bc['typography_fault']}** | `R6323-33` cites `L. 63511` for `L. 6351-1` |
 | Old-code article kept in force that cites an article repealed later | **{n_frozen_dead}** | `L323-21` cites `L323-2`, repealed in 2020 |
