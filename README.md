@@ -47,6 +47,8 @@ Nous avons extrait **16 449** renvois à des articles de codes depuis le **Code 
 
 Method inspired by [`lexifina/lean-us-law`](https://github.com/lexifina/lean-us-law) and [`richardsondx/lean-canadian-law`](https://github.com/richardsondx/lean-canadian-law). Counts come from [`results/counts.json`](results/counts.json) and [`results/faults.csv`](results/faults.csv). The axiom figures come from `tools/audit.sh`.
 
+Earlier work: in October 2026, [Alison Tartary](https://alisontartary.com/code-du-travail/) published a list of 163 references in the Code du travail to articles that no longer exist.
+
 ---
 
 ## What Lean Checks, and What It Does Not
